@@ -265,12 +265,8 @@ It helps others discover the project and supports future development.
 
 ---
 
-## 👨‍💻 Author
-
-Developed by **Soham Kolte**
-
-GitHub:
-https://github.com/sohamkoltecc-ai
+## Credits  
+Assets shown Here Belong to its original Devloper @StylArts.
 
 ---
 
